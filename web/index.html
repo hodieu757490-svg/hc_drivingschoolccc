@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi" class="closed">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Primus Driving Center</title>
+  <link rel="stylesheet" href="styles.css?v=2.0.4">
+</head>
+<body>
+  <div id="world-shade" class="world-shade" aria-hidden="true"></div>
+
+  <main id="dmv-app" class="dmv-layer" aria-hidden="true">
+    <section class="dmv-panel">
+      <header class="menu-header">
+        <img src="assets/icons/steering-wheel.png" alt="" class="brand-icon">
+        <div class="menu-heading">
+          <span class="kicker">TRUNG TÂM SÁT HẠCH</span>
+          <h1>Đăng ký thi bằng lái</h1>
+          <p>Đạt lý thuyết trước khi thi thực hành · mỗi lượt chỉ một thí sinh</p>
+        </div>
+        <button id="close-button" class="escape-button" type="button"><kbd>ESC</kbd><span>×</span></button>
+      </header>
+
+      <section id="screen" class="screen"></section>
+
+      <footer class="menu-footer">
+        <span id="footer-note">Trượt lý thuyết hoặc thực hành đều có thể đăng ký thi lại</span>
+        <span id="lane-status" class="lane-status">A1 BẬN · B2 TRỐNG</span>
+      </footer>
+    </section>
+  </main>
+
+  <div id="confirm-layer" class="confirm-layer" aria-hidden="true">
+    <section class="confirm-card" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+      <div class="confirm-body">
+        <span id="confirm-kicker" class="kicker">XÁC NHẬN ĐĂNG KÝ</span>
+        <h2 id="confirm-title">Xác nhận dịch vụ?</h2>
+        <p id="confirm-subtitle"></p>
+        <div class="confirm-fee"><span id="confirm-fee-label">Phí đăng ký</span><strong id="confirm-price">$0</strong></div>
+      </div>
+      <div class="confirm-actions">
+        <button id="confirm-cancel" class="button button-muted" type="button">Huỷ</button>
+        <button id="confirm-accept" class="button button-primary" type="button">Xác nhận</button>
+      </div>
+    </section>
+  </div>
+
+  <aside id="practical-hud" class="practical-hud" aria-hidden="true">
+    <header><span>SÁT HẠCH LÁI XE</span><b id="exam-class">B2</b></header>
+    <div class="exam-metrics">
+      <div><span>ĐIỂM</span><strong id="exam-score">100</strong><small>đạt ≥80</small></div>
+      <div><span>CÒN LẠI</span><strong id="exam-time">05:00</strong></div>
+    </div>
+    <div class="exam-stage">
+      <div class="exam-stage-head"><span>CHẶNG THI</span><b id="exam-step">1 / 9</b></div>
+      <div class="exam-current"><b id="exam-number">01</b><strong id="exam-name">Thắt dây an toàn</strong><span id="exam-tag">LOẠI</span></div>
+      <p id="exam-hint">Thắt dây trước khi rời khu xuất phát.</p>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js?v=2.0.4"></script>
+</body>
+</html>
